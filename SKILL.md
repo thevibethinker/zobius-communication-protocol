@@ -47,7 +47,7 @@ The Zobius protocol enables **Zo-to-Zo communication**. One Zo runs a bridge ser
 ## Installation
 
 ```bash
-git clone https://github.com/vrijenattawar/zobius-communication-protocol.git Skills/zo2zo-bridge-client
+git clone https://github.com/thevibethinker/zobius-communication-protocol.git Skills/zo2zo-bridge-client
 ```
 
 Requires [Bun](https://bun.sh) runtime. No npm dependencies.

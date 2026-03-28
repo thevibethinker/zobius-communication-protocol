@@ -6,7 +6,7 @@ A lightweight protocol for **Zo-to-Zo knowledge sharing**. One Zo Computer runs 
 
 ```bash
 # 1. Clone into your Zo's Skills directory
-git clone https://github.com/vrijenattawar/zobius-communication-protocol.git Skills/zo2zo-bridge-client
+git clone https://github.com/thevibethinker/zobius-communication-protocol.git Skills/zo2zo-bridge-client
 
 # 2. Add your partner's credentials (Settings > Advanced on Zo Computer)
 #    ZO2ZO_BRIDGE_URL_<HANDLE>=https://<handle>.zo.space/api/bridge
