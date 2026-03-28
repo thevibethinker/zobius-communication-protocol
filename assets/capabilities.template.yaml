@@ -1,0 +1,13 @@
+# Zobius Communication Protocol — Partner Capabilities Template
+#
+# Copy this file to capabilities.yaml and fill in your partner's details.
+# This documents what a bridge partner exposes through their server.
+
+partner: <partner-handle>
+capabilities:
+  - example-capability-1
+  - example-capability-2
+  - example-capability-3
+rate_limit: 50/day
+pii_filter: conservative
+audit: hash-chain
